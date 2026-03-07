@@ -48,7 +48,7 @@ async def get_item(item_id: int):
         "description": f"This is item number {item_id}",
     }
 
-
+# My new feature
 @app.post("/api/items")
 async def create_item(name: str, description: str):
     """Create a new item."""
